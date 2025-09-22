@@ -1,0 +1,66 @@
+/* Estilos simples para centralizar e deixar legível */
+body {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+}
+
+p.lead {
+  margin-top: 0.25rem;
+  color: #444;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.6rem;
+  font-size: 1rem;
+  margin-top: 0.6rem;
+  box-sizing: border-box;
+}
+
+button {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.55rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+}
+
+#guess-button {
+  background: #4f46e5;
+  color: white;
+}
+
+#restart-button {
+  background: #10b981;
+  color: white;
+}
+
+.message {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.attempts {
+  margin-top: 0.4rem;
+  color: #666;
+}
